@@ -1,0 +1,140 @@
+    body{
+        margin: 0;
+        padding: 0;
+    }
+    #naviation_bar{
+        position:fixed;
+        background-color: white;
+        width: 100%;
+        box-shadow: 0px 1px 2px gray;
+        z-index: 1;
+    }
+    #naviation_bar a{
+        text-decoration: 0;
+        color: black;
+        font-size: 15px;
+        padding: 8px;
+        margin: 10px;
+        display:inline-block;
+        letter-spacing: 4px;
+        padding-left: 22px;
+    }
+    #navright{
+        float: right;
+        margin-right: 6px;
+    }
+    #home_page{
+        position: relative;
+        text-align: center;
+        color: rgb(87, 87, 87);
+        letter-spacing: 3px;
+        width: 50%;
+         height:auto;
+
+
+        
+    }
+    #home_para{
+        position: absolute;
+        bottom: 3px;
+        left: 20px;
+        font-size: 37px;
+    }
+  #all_sections{
+    width: 70%;
+    margin: auto;
+
+  }
+
+  #about_image{
+    width:49%;
+    float: left;
+    opacity: 0.8;
+    padding-top: 75px;
+    border-radius: 15px;
+    padding-bottom: 80px;
+    
+  }
+
+  #about_image img{
+    border-radius: 5px;
+
+  }
+  #about_content{
+    box-sizing: border-box;
+    width: 51%;
+    float: left;
+    padding: 65px 20px;
+    font-family: "Times New Roman", Times, serif;
+    
+  }
+
+#about_section::after{
+    content: " ";
+    display: table;
+    clear: both;
+}
+
+
+
+
+
+#menu_section::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+#content{
+    width: 49%;
+    float: left;
+    padding-top: 70px;
+    
+}
+#image{
+    width:49%;
+    float: left;
+    opacity: 0.8;
+    padding-top: 75px;
+    padding-bottom: 75px;
+   
+
+}
+#image img{
+    border-radius: 5px;
+
+  }
+#contact_section{
+    padding-top: 40px;
+    padding-bottom: 30px;
+    font-family: "Times New Roman", Times, serif;
+}
+#contact_section input[type="text"],#contact_section input[type="date"], #contact_section input[type="number"],  #contact_section input[type="datetime-local"]{
+    width: 100%;
+    font-size: 15px;
+    border: none;
+    border-bottom: 1px solid rgb(202, 200, 200);
+    padding: 15px;
+    margin-bottom: 30px;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+#press{
+    
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    padding: 13px;
+
+}
+#footer{
+    padding-top: 80px;
+    text-align: center;
+    background-color:#F2F2F2;
+    padding: 50px;
+    font-size: 15px;
+
+}
+#footer a{
+    color: black;
+    
+}
